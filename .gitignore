@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Transcript and summary data (proprietary earnings call content)
+transcripts/
+summaries/
+transcripts_test/
+
+# Generated output files
+eval_checkpoint.json
+session_log.md
+session_output.md
+review_output.txt
+review_output - Copy.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
